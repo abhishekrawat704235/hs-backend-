@@ -14,10 +14,8 @@ dotenv.config({ path: path.join(path.dirname(fileURLToPath(import.meta.url)), '.
 
 const app = express();
 const allowedOrigins = new Set([
-  'https://abhishekrawat704235.github.io',
-  'https://hstaekwondoacademy.in',
   'https://www.hstaekwondoacademy.in',
-  'http://localhost:5173',
+  'https://hs-backend-95wv-git-main-abhishek-953f.vercel.app/',
   process.env.FRONTEND_URL,
 ].filter(Boolean));
 
